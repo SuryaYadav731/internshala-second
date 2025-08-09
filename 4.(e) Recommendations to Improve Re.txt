@@ -1,0 +1,44 @@
+4.(e) Recommendations to Improve Redemption & Retention
+
+Boost Redemption:
+Run bonus redemption events, send expiry reminders, allow smaller redemptions, and bundle points with promotions.
+
+Increase Retention:
+Offer extra perks for lower tiers, target at-risk customers with special offers, personalize promotions, and engage customers post-purchase.
+
+Optimize Loyalty Program:
+Add gamification, give experiential rewards, and improve onboarding so members know how to earn and redeem points easily.
+
+
+5(e).Summary – Store-Specific Campaign Recommendations
+Run campaigns in stores with high churn rates but strong sales, because retaining these customers gives the best ROI.
+
+Key targeting rules:
+Churn Rate > 40%
+Avg. Transaction Amount > $200
+Focus on regions or store types showing higher churn.
+
+Campaign ideas:
+Double loyalty points for a limited time.
+Personalized offers for high-spending customers at risk of churn.
+Local events or engagement drives in high-competition regions.
+Early access to discounts for loyal customers.
+
+
+
+7.d
+
+Recommendations
+
+Target high-value churn-risk customers: Run immediate win-back offers (personalized discounts or double points) for customers with High CLV and Days Since Last Purchase > 90.
+
+Boost loyalty redemption & engagement: Introduce limited-time bonus redemption events and expiry reminders; simplify small-amount redemptions to increase redemption rates (especially Gold & Silver tiers).
+Store-level retention campaigns: Prioritize stores with high churn & high avg transaction (run targeted promotions, local events, and loyalty incentives).
+
+What TESCO should do to retain more customers
+Personalize offers by segment (CLV + churn-risk) and reward incremental behavior (e.g., move from Mid → High tier).
+Improve redemption experience and communicate benefits.
+
+Where to focus next
+Regions with above-average churn and high average transaction value.
+Loyalty tiers with low redemption rates but mid/high spend.
